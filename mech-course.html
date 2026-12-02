@@ -1,0 +1,140 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>html,body{margin:0;padding:0;background:#fff}svg{display:block}</style></head><body><svg xmlns="http://www.w3.org/2000/svg" width="780" height="920" viewBox="0 0 780 920" font-family="Microsoft YaHei, SimHei, sans-serif">
+  <defs>
+    <marker id="aR" markerWidth="11" markerHeight="9" refX="10" refY="4.5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0,0 L11,4.5 L0,9 z" fill="#000"/>
+    </marker>
+    <marker id="aL" markerWidth="11" markerHeight="9" refX="1" refY="4.5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M11,0 L0,4.5 L11,9 z" fill="#000"/>
+    </marker>
+  </defs>
+
+  <rect width="780" height="920" fill="#ffffff"/>
+
+  <!-- ============ 固定机座：粗实线 + 影线 ============ -->
+  <rect x="212" y="702" width="96" height="58" fill="#ffffff" stroke="#000" stroke-width="2.6"/>
+  <line x1="140" y1="760" x2="690" y2="760" stroke="#000" stroke-width="3"/>
+  <g stroke="#000" stroke-width="1.2">
+    <line x1="152" y1="761" x2="136" y2="780"/>
+    <line x1="176" y1="761" x2="160" y2="780"/>
+    <line x1="200" y1="761" x2="184" y2="780"/>
+    <line x1="224" y1="761" x2="208" y2="780"/>
+    <line x1="248" y1="761" x2="232" y2="780"/>
+    <line x1="272" y1="761" x2="256" y2="780"/>
+    <line x1="296" y1="761" x2="280" y2="780"/>
+    <line x1="320" y1="761" x2="304" y2="780"/>
+    <line x1="344" y1="761" x2="328" y2="780"/>
+    <line x1="368" y1="761" x2="352" y2="780"/>
+    <line x1="392" y1="761" x2="376" y2="780"/>
+    <line x1="416" y1="761" x2="400" y2="780"/>
+    <line x1="440" y1="761" x2="424" y2="780"/>
+    <line x1="464" y1="761" x2="448" y2="780"/>
+    <line x1="488" y1="761" x2="472" y2="780"/>
+    <line x1="512" y1="761" x2="496" y2="780"/>
+    <line x1="536" y1="761" x2="520" y2="780"/>
+    <line x1="560" y1="761" x2="544" y2="780"/>
+    <line x1="584" y1="761" x2="568" y2="780"/>
+    <line x1="608" y1="761" x2="592" y2="780"/>
+    <line x1="632" y1="761" x2="616" y2="780"/>
+    <line x1="656" y1="761" x2="640" y2="780"/>
+    <line x1="680" y1="761" x2="664" y2="780"/>
+  </g>
+
+  <!-- ============ 转动轴线（细点划线） ============ -->
+  <line x1="260" y1="768" x2="260" y2="674" stroke="#000" stroke-width="1" stroke-dasharray="13 3 2 3"/>
+  <line x1="549" y1="188" x2="549" y2="330" stroke="#000" stroke-width="1" stroke-dasharray="13 3 2 3"/>
+
+  <!-- ============ 构件（粗实线）============ -->
+  <g stroke="#000" stroke-width="4.2" stroke-linecap="round">
+    <line x1="260" y1="702" x2="260" y2="557"/>
+    <line x1="260" y1="557" x2="260" y2="277"/>
+    <line x1="260" y1="277" x2="260" y2="217"/>
+    <line x1="260" y1="217" x2="549" y2="217"/>
+    <line x1="549" y1="217" x2="549" y2="304"/>
+  </g>
+
+  <!-- ============ 末端执行器（法兰 + 二指夹爪） ============ -->
+  <rect x="522" y="304" width="54" height="12" fill="#ffffff" stroke="#000" stroke-width="2.6"/>
+  <g stroke="#000" stroke-width="2.6" fill="none" stroke-linecap="square">
+    <line x1="527" y1="316" x2="527" y2="354"/>
+    <line x1="527" y1="354" x2="541" y2="354"/>
+    <line x1="571" y1="316" x2="571" y2="354"/>
+    <line x1="571" y1="354" x2="557" y2="354"/>
+  </g>
+
+  <!-- ============ 六个转动关节 ============ -->
+  <!-- ① 底座回转（绕竖直轴：环绕轴线的椭圆环 + 箭头） -->
+  <circle cx="260" cy="702" r="9.5" fill="#ffffff" stroke="#000" stroke-width="2.3"/>
+  <circle cx="260" cy="702" r="2" fill="#000"/>
+  <path d="M226,690 A34,11 0 0 1 294,690" fill="none" stroke="#000" stroke-width="1.7" marker-end="url(#aR)"/>
+  <path d="M294,690 A34,11 0 0 1 226,690" fill="none" stroke="#000" stroke-width="1.7"/>
+
+  <!-- ② 大臂俯仰（课件 p20 转动关节符号：橄榄形双向回转环 + 贯穿直杆，轴线 ⊥ 纸面） -->
+  <path d="M260,540 Q282,557 260,574 Q238,557 260,540 Z" fill="#ffffff" stroke="#000" stroke-width="2.3" stroke-linejoin="round"/>
+  <line x1="260" y1="542" x2="260" y2="574" stroke="#000" stroke-width="1.5"/>
+
+  <!-- ③ 小臂俯仰（轴线垂直于纸面，与 ② 平行：同 ② 画法） -->
+  <path d="M260,260 Q282,277 260,294 Q238,277 260,260 Z" fill="#ffffff" stroke="#000" stroke-width="2.3" stroke-linejoin="round"/>
+  <line x1="260" y1="262" x2="260" y2="294" stroke="#000" stroke-width="1.5"/>
+
+  <!-- ④ 小臂回转（绕小臂自身轴线：环抱该杆的椭圆弧 + 箭头） -->
+  <path d="M420,208.5 A23,8.5 0 1 1 419,225.5" fill="none" stroke="#000" stroke-width="1.7" marker-end="url(#aR)"/>
+
+  <!-- ⑤ 腕部摆动（轴线垂直于纸面，位于腕心：同 ② 画法） -->
+  <path d="M549,200 Q571,217 549,234 Q527,217 549,200 Z" fill="#ffffff" stroke="#000" stroke-width="2.3" stroke-linejoin="round"/>
+  <line x1="549" y1="202" x2="549" y2="234" stroke="#000" stroke-width="1.5"/>
+
+  <!-- ⑥ 法兰回转（轴线沿末端） -->
+  <path d="M520,270 A29,10 0 1 1 578,270" fill="none" stroke="#000" stroke-width="1.8" marker-end="url(#aR)"/>
+
+  <!-- ============ 尺寸标注 ============ -->
+  <g stroke="#000" stroke-width="1" fill="none">
+    <!-- d1 = 203：安装面 → 肩部轴线 -->
+    <line x1="312" y1="760" x2="386" y2="760"/>
+    <line x1="272" y1="557" x2="386" y2="557"/>
+    <line x1="378" y1="760" x2="378" y2="557" marker-start="url(#aL)" marker-end="url(#aR)"/>
+
+    <!-- a2 = 280：大臂 -->
+    <line x1="248" y1="277" x2="144" y2="277"/>
+    <line x1="248" y1="557" x2="144" y2="557"/>
+    <line x1="152" y1="557" x2="152" y2="277" marker-start="url(#aL)" marker-end="url(#aR)"/>
+
+    <!-- a3 = 60：肘部偏置（J3 轴线 → 小臂轴线） -->
+    <line x1="272" y1="277" x2="388" y2="277"/>
+    <line x1="272" y1="217" x2="388" y2="217"/>
+    <line x1="380" y1="277" x2="380" y2="217" marker-start="url(#aL)" marker-end="url(#aR)"/>
+
+    <!-- d4 = 289：小臂 -->
+    <line x1="260" y1="204" x2="260" y2="162"/>
+    <line x1="549" y1="204" x2="549" y2="162"/>
+    <line x1="260" y1="170" x2="549" y2="170" marker-start="url(#aL)" marker-end="url(#aR)"/>
+
+    <!-- d6 = 87：腕心 → 法兰 -->
+    <line x1="560" y1="217" x2="664" y2="217"/>
+    <line x1="580" y1="304" x2="664" y2="304"/>
+    <line x1="656" y1="217" x2="656" y2="304" marker-start="url(#aL)" marker-end="url(#aR)"/>
+  </g>
+
+  <g font-size="16" fill="#000" font-weight="600">
+    <text x="366" y="662" text-anchor="middle" transform="rotate(-90,366,662)">203</text>
+    <text x="140" y="419" text-anchor="middle" transform="rotate(-90,140,419)">280</text>
+    <text x="394" y="252" text-anchor="start">60</text>
+    <text x="406" y="161" text-anchor="middle">289</text>
+    <text x="647" y="262" text-anchor="middle" transform="rotate(-90,647,262)">87</text>
+  </g>
+
+  <!-- ============ 关节编号 ============ -->
+  <g font-size="19" fill="#000" font-weight="700">
+    <text x="202" y="740" text-anchor="end">①</text>
+    <text x="214" y="596" text-anchor="start">②</text>
+    <text x="214" y="268" text-anchor="start">③</text>
+    <text x="434" y="196" text-anchor="start">④</text>
+    <text x="566" y="200" text-anchor="start">⑤</text>
+    <text x="586" y="276" text-anchor="start">⑥</text>
+  </g>
+
+  <!-- ============ 图名与说明 ============ -->
+  <text x="390" y="852" text-anchor="middle" font-size="18" font-weight="700" fill="#000">图 1　OBOT 桌面六轴机械臂机构运动简图（6R，球形手腕）</text>
+  <text x="390" y="880" text-anchor="middle" font-size="13" fill="#000">① 底座回转　② 大臂俯仰　③ 小臂俯仰　④ 小臂回转　⑤ 腕部摆动　⑥ 法兰回转</text>
+  <text x="390" y="902" text-anchor="middle" font-size="13" fill="#000">橄榄形环（中穿直杆）＝该轴垂直于纸面；①④⑥ 以环绕轴线的弧形箭头表示绕自身轴线的回转</text>
+</svg>
+</body></html>
